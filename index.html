@@ -1980,13 +1980,13 @@ Your driver can facilitate communications with multiple types of proxies for a s
 </tr>
 <tr>
 <td><a href="https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-dynamic-notifications-cool_setpoint_resolution_c">COOL_SETPOINT_RESOLUTION_C</a></td>
-<td>INT</td>
+<td>DOUBLE</td>
 <td>1</td>
 <td><code>setpoint_cool_resolution_c</code></td>
 </tr>
 <tr>
 <td><a href="https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-dynamic-notifications-cool_setpoint_resolution_f">COOL_SETPOINT_RESOLUTION_F</a></td>
-<td>INT</td>
+<td>DOUBLE</td>
 <td>1</td>
 <td><code>setpoint_cool_resolution_f</code></td>
 </tr>
@@ -2088,13 +2088,13 @@ Your driver can facilitate communications with multiple types of proxies for a s
 </tr>
 <tr>
 <td><a href="https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-dynamic-notifications-heat_setpoint_resolution_c">HEAT_SETPOINT_RESOLUTION_C</a></td>
-<td>INT</td>
+<td>DOUBLE</td>
 <td>1</td>
 <td><code>setpoint_heat_resolution_c</code></td>
 </tr>
 <tr>
 <td><a href="https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-dynamic-notifications-heat_setpoint_resolution_f">HEAT_SETPOINT_RESOLUTION_F</a></td>
-<td>INT</td>
+<td>DOUBLE</td>
 <td>1</td>
 <td><code>setpoint_heat_resolution_f</code></td>
 </tr>
@@ -2142,13 +2142,13 @@ Your driver can facilitate communications with multiple types of proxies for a s
 </tr>
 <tr>
 <td><a href="https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-dynamic-notifications-outdoor_temperature_resolution_c">OUTDOOR_TEMPERATURE_RESOLUTION_C</a></td>
-<td>INT</td>
+<td>DOUBLE</td>
 <td>1</td>
 <td><code>outdoor_temperature_resolution_c</code></td>
 </tr>
 <tr>
 <td><a href="https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-dynamic-notifications-outdoor_temperature_resolution_f">OUTDOOR_TEMPERATURE_RESOLUTION_F</a></td>
-<td>INT</td>
+<td>DOUBLE</td>
 <td>1</td>
 <td><code>outdoor_temperature_resolution_f</code></td>
 </tr>
@@ -2178,13 +2178,13 @@ Your driver can facilitate communications with multiple types of proxies for a s
 </tr>
 <tr>
 <td><a href="https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-dynamic-notifications-single_setpoint_resolution_c">SINGLE_SETPOINT_RESOLUTION_C</a></td>
-<td>INT</td>
+<td>DOUBLE</td>
 <td>1</td>
 <td><code>setpoint_single_resolution_c</code></td>
 </tr>
 <tr>
 <td><a href="https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-dynamic-notifications-single_setpoint_resolution_f">SINGLE_SETPOINT_RESOLUTION_F</a></td>
-<td>INT</td>
+<td>DOUBLE</td>
 <td>1</td>
 <td><code>setpoint_single_resolution_f</code></td>
 </tr>
@@ -2214,13 +2214,13 @@ Your driver can facilitate communications with multiple types of proxies for a s
 </tr>
 <tr>
 <td><a href="https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-dynamic-notifications-temperature_resolution_c">TEMPERATURE_RESOLUTION_C</a></td>
-<td>INT</td>
+<td>DOUBLE</td>
 <td>1</td>
 <td><code>current_temperature_resolution_c</code></td>
 </tr>
 <tr>
 <td><a href="https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-dynamic-notifications-temperature_resolution_f">TEMPERATURE_RESOLUTION_F</a></td>
-<td>INT</td>
+<td>DOUBLE</td>
 <td>1</td>
 <td><code>current_temperature_resolution_f</code></td>
 </tr>
@@ -3665,7 +3665,7 @@ Your driver can facilitate communications with multiple types of proxies for a s
 <span class="c1">--SendNotify("DYNAMIC_CAPABILITIES_CHANGED", Params, BindingID)</span>
 </code></pre></div>
 <h2 id='thermostat-dynamic-notifications-cool_setpoint_resolution_c'>COOL_SETPOINT_RESOLUTION_C</h2>
-<p>An optional parameter included in a <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-notifications-dynamic_capabilities_changed-tstat"><code>DYNAMIC_CAPABILITIES_CHANGED</code></a> notification received by the proxy via a <code>C4:SendToProxy</code> call. It is a string-based integer value used to update the cool setpoint resolution in Celsius. The value is passed through the payload as a string representation of the number and is applied to the corresponding <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>setpoint_cool_resolution_c</code></a> capability. If the parameter is not provided, the default is <code>1</code>.</p>
+<p>An optional parameter included in a <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-notifications-dynamic_capabilities_changed-tstat"><code>DYNAMIC_CAPABILITIES_CHANGED</code></a> notification received by the proxy via a <code>C4:SendToProxy</code> call. It is a string-based decimal value (for example <code>&quot;0.5&quot;</code>) used to update the cool setpoint resolution in Celsius. The value is passed through the payload as a string representation of the number and is applied to the corresponding <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>setpoint_cool_resolution_c</code></a> capability. If the parameter is not provided, the default is <code>1</code>.</p>
 <h3 id='thermostat-dynamic-notifications-cool_setpoint_resolution_c-name'>Name</h3>
 
 <p><code>COOL_SETPOINT_RESOLUTION_C ()</code></p>
@@ -3682,7 +3682,7 @@ Your driver can facilitate communications with multiple types of proxies for a s
 </thead><tbody>
 <tr>
 <td>COOL_SETPOINT_RESOLUTION_C</td>
-<td>INT</td>
+<td>DOUBLE</td>
 <td>1</td>
 <td><a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>setpoint_cool_resolution_c</code></a></td>
 <td>0.01-100</td>
@@ -3702,7 +3702,7 @@ Your driver can facilitate communications with multiple types of proxies for a s
 <span class="c1">--SendNotify("DYNAMIC_CAPABILITIES_CHANGED", Params, BindingID)</span>
 </code></pre></div>
 <h2 id='thermostat-dynamic-notifications-cool_setpoint_resolution_f'>COOL_SETPOINT_RESOLUTION_F</h2>
-<p>An optional parameter included in a <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-notifications-dynamic_capabilities_changed-tstat"><code>DYNAMIC_CAPABILITIES_CHANGED</code></a> notification received by the proxy via a <code>C4:SendToProxy</code> call. It is a string-based integer value used to update the cool setpoint resolution in Fahrenheit. The value is passed through the payload as a string representation of the number and is applied to the corresponding <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>setpoint_cool_resolution_f</code></a> capability. If the parameter is not provided, the default is <code>1</code>.</p>
+<p>An optional parameter included in a <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-notifications-dynamic_capabilities_changed-tstat"><code>DYNAMIC_CAPABILITIES_CHANGED</code></a> notification received by the proxy via a <code>C4:SendToProxy</code> call. It is a string-based decimal value (for example <code>&quot;0.5&quot;</code>) used to update the cool setpoint resolution in Fahrenheit. The value is passed through the payload as a string representation of the number and is applied to the corresponding <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>setpoint_cool_resolution_f</code></a> capability. If the parameter is not provided, the default is <code>1</code>.</p>
 <h3 id='thermostat-dynamic-notifications-cool_setpoint_resolution_f-name'>Name</h3>
 
 <p><code>COOL_SETPOINT_RESOLUTION_F ()</code></p>
@@ -3719,7 +3719,7 @@ Your driver can facilitate communications with multiple types of proxies for a s
 </thead><tbody>
 <tr>
 <td>COOL_SETPOINT_RESOLUTION_F</td>
-<td>INT</td>
+<td>DOUBLE</td>
 <td>1</td>
 <td><a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>setpoint_cool_resolution_f</code></a></td>
 <td>0.01-100</td>
@@ -4319,7 +4319,7 @@ Your driver can facilitate communications with multiple types of proxies for a s
 <span class="c1">--SendNotify("DYNAMIC_CAPABILITIES_CHANGED", Params, BindingID)</span>
 </code></pre></div>
 <h2 id='thermostat-dynamic-notifications-heat_setpoint_resolution_c'>HEAT_SETPOINT_RESOLUTION_C</h2>
-<p>An optional parameter included in a <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-notifications-dynamic_capabilities_changed-tstat"><code>DYNAMIC_CAPABILITIES_CHANGED</code></a> notification received by the proxy via a <code>C4:SendToProxy</code> call. It is a string-based integer value used to update the heat setpoint resolution in Celsius. The value is passed through the payload as a string representation of the number and is applied to the corresponding <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>setpoint_heat_resolution_c</code></a> capability. If the parameter is not provided, the default is <code>1</code>.</p>
+<p>An optional parameter included in a <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-notifications-dynamic_capabilities_changed-tstat"><code>DYNAMIC_CAPABILITIES_CHANGED</code></a> notification received by the proxy via a <code>C4:SendToProxy</code> call. It is a string-based decimal value (for example <code>&quot;0.5&quot;</code>) used to update the heat setpoint resolution in Celsius. The value is passed through the payload as a string representation of the number and is applied to the corresponding <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>setpoint_heat_resolution_c</code></a> capability. If the parameter is not provided, the default is <code>1</code>.</p>
 <h3 id='thermostat-dynamic-notifications-heat_setpoint_resolution_c-name'>Name</h3>
 
 <p><code>HEAT_SETPOINT_RESOLUTION_C ()</code></p>
@@ -4335,7 +4335,7 @@ Your driver can facilitate communications with multiple types of proxies for a s
 </thead><tbody>
 <tr>
 <td>HEAT_SETPOINT_RESOLUTION_C</td>
-<td>INT</td>
+<td>DOUBLE</td>
 <td>1</td>
 <td><a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>setpoint_heat_resolution_c</code></a></td>
 <td>Heat setpoint resolution in Celsius.</td>
@@ -4354,7 +4354,7 @@ Your driver can facilitate communications with multiple types of proxies for a s
 <span class="c1">--SendNotify("DYNAMIC_CAPABILITIES_CHANGED", Params, BindingID)</span>
 </code></pre></div>
 <h2 id='thermostat-dynamic-notifications-heat_setpoint_resolution_f'>HEAT_SETPOINT_RESOLUTION_F</h2>
-<p>An optional parameter included in a <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-notifications-dynamic_capabilities_changed-tstat"><code>DYNAMIC_CAPABILITIES_CHANGED</code></a> notification received by the proxy via a <code>C4:SendToProxy</code> call. It is a string-based integer value used to update the heat setpoint resolution in Fahrenheit. The value is passed through the payload as a string representation of the number and is applied to the corresponding <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>setpoint_heat_resolution_f</code></a> capability. If the parameter is not provided, the default is <code>1</code>.</p>
+<p>An optional parameter included in a <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-notifications-dynamic_capabilities_changed-tstat"><code>DYNAMIC_CAPABILITIES_CHANGED</code></a> notification received by the proxy via a <code>C4:SendToProxy</code> call. It is a string-based decimal value (for example <code>&quot;0.5&quot;</code>) used to update the heat setpoint resolution in Fahrenheit. The value is passed through the payload as a string representation of the number and is applied to the corresponding <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>setpoint_heat_resolution_f</code></a> capability. If the parameter is not provided, the default is <code>1</code>.</p>
 <h3 id='thermostat-dynamic-notifications-heat_setpoint_resolution_f-name'>Name</h3>
 
 <p><code>HEAT_SETPOINT_RESOLUTION_F ()</code></p>
@@ -4370,7 +4370,7 @@ Your driver can facilitate communications with multiple types of proxies for a s
 </thead><tbody>
 <tr>
 <td>HEAT_SETPOINT_RESOLUTION_F</td>
-<td>INT</td>
+<td>DOUBLE</td>
 <td>1</td>
 <td><a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>setpoint_heat_resolution_f</code></a></td>
 <td>Heat setpoint resolution in Fahrenheit.</td>
@@ -4642,7 +4642,7 @@ Your driver can facilitate communications with multiple types of proxies for a s
 <span class="c1">--SendNotify("DYNAMIC_CAPABILITIES_CHANGED", Params, BindingID)</span>
 </code></pre></div>
 <h2 id='thermostat-dynamic-notifications-outdoor_temperature_resolution_c'>OUTDOOR_TEMPERATURE_RESOLUTION_C</h2>
-<p>An optional parameter included in a <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-notifications-dynamic_capabilities_changed-tstat"><code>DYNAMIC_CAPABILITIES_CHANGED</code></a> notification received by the proxy via a <code>C4:SendToProxy</code> call. It is a string-based integer value used to update the outdoor temperature resolution in Celsius. The value is passed through the payload as a string representation of the number and is applied to the corresponding <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>outdoor_temperature_resolution_c</code></a> capability. If the parameter is not provided, the default is <code>1</code>.</p>
+<p>An optional parameter included in a <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-notifications-dynamic_capabilities_changed-tstat"><code>DYNAMIC_CAPABILITIES_CHANGED</code></a> notification received by the proxy via a <code>C4:SendToProxy</code> call. It is a string-based decimal value (for example <code>&quot;0.5&quot;</code>) used to update the outdoor temperature resolution in Celsius. The value is passed through the payload as a string representation of the number and is applied to the corresponding <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>outdoor_temperature_resolution_c</code></a> capability. If the parameter is not provided, the default is <code>1</code>.</p>
 <h3 id='thermostat-dynamic-notifications-outdoor_temperature_resolution_c-name'>Name</h3>
 
 <p><code>OUTDOOR_TEMPERATURE_RESOLUTION_C ()</code></p>
@@ -4658,7 +4658,7 @@ Your driver can facilitate communications with multiple types of proxies for a s
 </thead><tbody>
 <tr>
 <td>OUTDOOR_TEMPERATURE_RESOLUTION_C</td>
-<td>INT</td>
+<td>DOUBLE</td>
 <td>1</td>
 <td><a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>outdoor_temperature_resolution_c</code></a></td>
 <td>Outdoor temperature resolution in Celsius.</td>
@@ -4677,7 +4677,7 @@ Your driver can facilitate communications with multiple types of proxies for a s
 <span class="c1">--SendNotify("DYNAMIC_CAPABILITIES_CHANGED", Params, BindingID)</span>
 </code></pre></div>
 <h2 id='thermostat-dynamic-notifications-outdoor_temperature_resolution_f'>OUTDOOR_TEMPERATURE_RESOLUTION_F</h2>
-<p>An optional parameter included in a <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-notifications-dynamic_capabilities_changed-tstat"><code>DYNAMIC_CAPABILITIES_CHANGED</code></a> notification received by the proxy via a <code>C4:SendToProxy</code> call. It is a string-based integer value used to update the outdoor temperature resolution in Fahrenheit. The value is passed through the payload as a string representation of the number and is applied to the corresponding <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>outdoor_temperature_resolution_f</code></a> capability. If the parameter is not provided, the default is <code>1</code>.</p>
+<p>An optional parameter included in a <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-notifications-dynamic_capabilities_changed-tstat"><code>DYNAMIC_CAPABILITIES_CHANGED</code></a> notification received by the proxy via a <code>C4:SendToProxy</code> call. It is a string-based decimal value (for example <code>&quot;0.5&quot;</code>) used to update the outdoor temperature resolution in Fahrenheit. The value is passed through the payload as a string representation of the number and is applied to the corresponding <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>outdoor_temperature_resolution_f</code></a> capability. If the parameter is not provided, the default is <code>1</code>.</p>
 <h3 id='thermostat-dynamic-notifications-outdoor_temperature_resolution_f-name'>Name</h3>
 
 <p><code>OUTDOOR_TEMPERATURE_RESOLUTION_F ()</code></p>
@@ -4694,7 +4694,7 @@ Your driver can facilitate communications with multiple types of proxies for a s
 </thead><tbody>
 <tr>
 <td>OUTDOOR_TEMPERATURE_RESOLUTION_F</td>
-<td>INT</td>
+<td>DOUBLE</td>
 <td>1</td>
 <td><a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>outdoor_temperature_resolution_f</code></a></td>
 <td>0.01-100</td>
@@ -4862,7 +4862,7 @@ Your driver can facilitate communications with multiple types of proxies for a s
 <span class="c1">--SendNotify("DYNAMIC_CAPABILITIES_CHANGED", Params, BindingID)</span>
 </code></pre></div>
 <h2 id='thermostat-dynamic-notifications-single_setpoint_resolution_c'>SINGLE_SETPOINT_RESOLUTION_C</h2>
-<p>An optional parameter included in a <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-notifications-dynamic_capabilities_changed-tstat"><code>DYNAMIC_CAPABILITIES_CHANGED</code></a> notification received by the proxy via a <code>C4:SendToProxy</code> call. It is a string-based integer value used to update the single setpoint resolution in Celsius. The value is passed through the payload as a string representation of the number and is applied to the corresponding <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>setpoint_single_resolution_c</code></a> capability. If the parameter is not provided, the default is <code>1</code>.</p>
+<p>An optional parameter included in a <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-notifications-dynamic_capabilities_changed-tstat"><code>DYNAMIC_CAPABILITIES_CHANGED</code></a> notification received by the proxy via a <code>C4:SendToProxy</code> call. It is a string-based decimal value (for example <code>&quot;0.5&quot;</code>) used to update the single setpoint resolution in Celsius. The value is passed through the payload as a string representation of the number and is applied to the corresponding <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>setpoint_single_resolution_c</code></a> capability. If the parameter is not provided, the default is <code>1</code>.</p>
 <h3 id='thermostat-dynamic-notifications-single_setpoint_resolution_c-name'>Name</h3>
 
 <p><code>SINGLE_SETPOINT_RESOLUTION_C ()</code></p>
@@ -4878,7 +4878,7 @@ Your driver can facilitate communications with multiple types of proxies for a s
 </thead><tbody>
 <tr>
 <td>SINGLE_SETPOINT_RESOLUTION_C</td>
-<td>INT</td>
+<td>DOUBLE</td>
 <td>1</td>
 <td><a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>setpoint_single_resolution_c</code></a></td>
 <td>Single setpoint resolution in Celsius.</td>
@@ -4897,7 +4897,7 @@ Your driver can facilitate communications with multiple types of proxies for a s
 <span class="c1">--SendNotify("DYNAMIC_CAPABILITIES_CHANGED", Params, BindingID)</span>
 </code></pre></div>
 <h2 id='thermostat-dynamic-notifications-single_setpoint_resolution_f'>SINGLE_SETPOINT_RESOLUTION_F</h2>
-<p>An optional parameter included in a <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-notifications-dynamic_capabilities_changed-tstat"><code>DYNAMIC_CAPABILITIES_CHANGED</code></a> notification received by the proxy via a <code>C4:SendToProxy</code> call. It is a string-based integer value used to update the single setpoint resolution in Fahrenheit. The value is passed through the payload as a string representation of the number and is applied to the corresponding <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>setpoint_single_resolution_f</code></a> capability. If the parameter is not provided, the default is <code>1</code>.</p>
+<p>An optional parameter included in a <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-notifications-dynamic_capabilities_changed-tstat"><code>DYNAMIC_CAPABILITIES_CHANGED</code></a> notification received by the proxy via a <code>C4:SendToProxy</code> call. It is a string-based decimal value (for example <code>&quot;0.5&quot;</code>) used to update the single setpoint resolution in Fahrenheit. The value is passed through the payload as a string representation of the number and is applied to the corresponding <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>setpoint_single_resolution_f</code></a> capability. If the parameter is not provided, the default is <code>1</code>.</p>
 <h3 id='thermostat-dynamic-notifications-single_setpoint_resolution_f-name'>Name</h3>
 
 <p><code>SINGLE_SETPOINT_RESOLUTION_F ()</code></p>
@@ -4913,7 +4913,7 @@ Your driver can facilitate communications with multiple types of proxies for a s
 </thead><tbody>
 <tr>
 <td>SINGLE_SETPOINT_RESOLUTION_F</td>
-<td>INT</td>
+<td>DOUBLE</td>
 <td>1</td>
 <td><a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>setpoint_single_resolution_f</code></a></td>
 <td>Single setpoint resolution in Fahrenheit.</td>
@@ -5074,7 +5074,7 @@ Your driver can facilitate communications with multiple types of proxies for a s
 <span class="c1">--SendNotify("DYNAMIC_CAPABILITIES_CHANGED", Params, BindingID)</span>
 </code></pre></div>
 <h2 id='thermostat-dynamic-notifications-temperature_resolution_c'>TEMPERATURE_RESOLUTION_C</h2>
-<p>An optional parameter included in a <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-notifications-dynamic_capabilities_changed-tstat"><code>DYNAMIC_CAPABILITIES_CHANGED</code></a> notification received by the proxy via a <code>C4:SendToProxy</code> call. It is a string-based integer value used to update the current temperature resolution in Celsius. The value is passed through the payload as a string representation of the number and is applied to the corresponding <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>current_temperature_resolution_c</code></a> capability. If the parameter is not provided, the default is <code>1</code>.</p>
+<p>An optional parameter included in a <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-notifications-dynamic_capabilities_changed-tstat"><code>DYNAMIC_CAPABILITIES_CHANGED</code></a> notification received by the proxy via a <code>C4:SendToProxy</code> call. It is a string-based decimal value (for example <code>&quot;0.5&quot;</code>) used to update the current temperature resolution in Celsius. The value is passed through the payload as a string representation of the number and is applied to the corresponding <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>current_temperature_resolution_c</code></a> capability. If the parameter is not provided, the default is <code>1</code>.</p>
 <h3 id='thermostat-dynamic-notifications-temperature_resolution_c-name'>Name</h3>
 
 <p><code>TEMPERATURE_RESOLUTION_C ()</code></p>
@@ -5090,14 +5090,14 @@ Your driver can facilitate communications with multiple types of proxies for a s
 </thead><tbody>
 <tr>
 <td>TEMPERATURE_RESOLUTION_C</td>
-<td>INT</td>
+<td>DOUBLE</td>
 <td>1</td>
 <td><a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>current_temperature_resolution_c</code></a></td>
 <td>Current temperature resolution in Celsius.</td>
 </tr>
 </tbody></table>
 
-<h3 id='thermostat-dynamic-notifications-temperature_resolution_c-lua-example'>Lua example</h3><div class="highlight"><pre class="highlight lua tab-lua"><code><span class="kd">local</span> <span class="n">TemperatureResolutionC</span> <span class="o">=</span> <span class="mi">1</span>
+<h3 id='thermostat-dynamic-notifications-temperature_resolution_c-lua-example'>Lua example</h3><div class="highlight"><pre class="highlight lua tab-lua"><code><span class="kd">local</span> <span class="n">TemperatureResolutionC</span> <span class="o">=</span> <span class="mi">0</span><span class="p">.</span><span class="mi">1</span>
 
 <span class="kd">local</span> <span class="n">Params</span> <span class="o">=</span> <span class="p">{</span>
     <span class="n">TEMPERATURE_RESOLUTION_C</span> <span class="o">=</span> <span class="nb">tostring</span><span class="p">(</span><span class="n">TemperatureResolutionC</span><span class="p">)</span>
@@ -5109,7 +5109,7 @@ Your driver can facilitate communications with multiple types of proxies for a s
 <span class="c1">--SendNotify("DYNAMIC_CAPABILITIES_CHANGED", Params, BindingID)</span>
 </code></pre></div>
 <h2 id='thermostat-dynamic-notifications-temperature_resolution_f'>TEMPERATURE_RESOLUTION_F</h2>
-<p>An optional parameter included in a <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-notifications-dynamic_capabilities_changed-tstat"><code>DYNAMIC_CAPABILITIES_CHANGED</code></a> notification received by the proxy via a <code>C4:SendToProxy</code> call. It is a string-based integer value used to update the current temperature resolution in Fahrenheit. The value is passed through the payload as a string representation of the number and is applied to the corresponding <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>current_temperature_resolution_f</code></a> capability. If the parameter is not provided, the default is <code>1</code>.</p>
+<p>An optional parameter included in a <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-notifications-dynamic_capabilities_changed-tstat"><code>DYNAMIC_CAPABILITIES_CHANGED</code></a> notification received by the proxy via a <code>C4:SendToProxy</code> call. It is a string-based decimal value (for example <code>&quot;0.5&quot;</code>) used to update the current temperature resolution in Fahrenheit. The value is passed through the payload as a string representation of the number and is applied to the corresponding <a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>current_temperature_resolution_f</code></a> capability. If the parameter is not provided, the default is <code>1</code>.</p>
 <h3 id='thermostat-dynamic-notifications-temperature_resolution_f-name'>Name</h3>
 
 <p><code>TEMPERATURE_RESOLUTION_F ()</code></p>
@@ -5125,14 +5125,14 @@ Your driver can facilitate communications with multiple types of proxies for a s
 </thead><tbody>
 <tr>
 <td>TEMPERATURE_RESOLUTION_F</td>
-<td>INT</td>
+<td>DOUBLE</td>
 <td>1</td>
 <td><a href="https://snap-one.github.io/docs-driverworks-proxyprotocol/#thermostat-capabilities"><code>current_temperature_resolution_f</code></a></td>
 <td>Current temperature resolution in Fahrenheit.</td>
 </tr>
 </tbody></table>
 
-<p><h3 id='thermostat-dynamic-notifications-temperature_resolution_f-lua-example'>Lua example</h3><div class="highlight"><pre class="highlight lua tab-lua"><code><span class="kd">local</span> <span class="n">TemperatureResolutionF</span> <span class="o">=</span> <span class="mi">1</span></p>
+<p><h3 id='thermostat-dynamic-notifications-temperature_resolution_f-lua-example'>Lua example</h3><div class="highlight"><pre class="highlight lua tab-lua"><code><span class="kd">local</span> <span class="n">TemperatureResolutionF</span> <span class="o">=</span> <span class="mi">0</span><span class="p">.</span><span class="mi">2</span></p>
 
 <p><span class="kd">local</span> <span class="n">Params</span> <span class="o">=</span> <span class="p">{</span>
     <span class="n">TEMPERATURE_RESOLUTION_F</span> <span class="o">=</span> <span class="nb">tostring</span><span class="p">(</span><span class="n">TemperatureResolutionF</span><span class="p">)</span>
