@@ -30,10 +30,10 @@ Modifies an existing preset. This command is only valid when the protocol driver
 
 ```xml
 <preset_fields>
-  <field id="heat_setpoint_f" value="65"/>
-  <field id="cool_setpoint_f" value="75"/>
-  <field id="humidify_setpoint" value="50"/>
-  <field id="fan_mode" value="On"/>
+  <field id="heat_setpoint_f" value="65"/>
+  <field id="cool_setpoint_f" value="75"/>
+  <field id="humidify_setpoint" value="50"/>
+  <field id="fan_mode" value="On"/>
 </preset_fields>
 ```
 

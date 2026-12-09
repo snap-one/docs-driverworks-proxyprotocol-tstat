@@ -23,7 +23,7 @@ Sets the single setpoint.
 
 ### Command Sent to Protocol Driver
 
-`SET_SETPOINT_SINGLE` - sends the clamped single setpoint to the protocol driver. The same command is sent when the proxy calculates the value itself (see `INC_SETPOINT_SINGLE` and `DEC_SETPOINT_SINGLE` when `can_inc_dec_setpoints` is false).
+`SET_SETPOINT_SINGLE` - sends the clamped single setpoint to the protocol driver. The same command is sent when the proxy calculates the value itself (see `INC_SETPOINT_SINGLE` and `DEC_SETPOINT_SINGLE` when `can_inc_dec_setpoints` is false).
 
 | Parameter    | Type   | Description |
 | ------------ | ------ | ----------- |

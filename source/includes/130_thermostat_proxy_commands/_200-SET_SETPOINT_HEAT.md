@@ -23,7 +23,7 @@ Sets the heat setpoint.
 
 ### Command Sent to Protocol Driver
 
-`SET_SETPOINT_HEAT` - sends the clamped heat setpoint to the protocol driver. The same command, with the same parameters, is sent when the proxy calculates the value itself (see `INC_SETPOINT_HEAT` and `DEC_SETPOINT_HEAT` when `can_inc_dec_setpoints` is false).
+`SET_SETPOINT_HEAT` - sends the clamped heat setpoint to the protocol driver. The same command, with the same parameters, is sent when the proxy calculates the value itself (see `INC_SETPOINT_HEAT` and `DEC_SETPOINT_HEAT` when `can_inc_dec_setpoints` is false).
 
 | Parameter    | Type   | Description |
 | ------------ | ------ | ----------- |

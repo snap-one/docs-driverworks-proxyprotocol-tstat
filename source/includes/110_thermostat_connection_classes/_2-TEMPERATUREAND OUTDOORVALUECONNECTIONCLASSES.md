@@ -25,7 +25,7 @@ The value has been initialized. OnBindingChanged will cause this command to be s
 
 | Parameter | Description |
 | --- | --- |
-|str | STATUS : Default is the status after first loading a driver and the value has never been set. `active` - Status if the value is active. `last_known `- The Last value received. The device either went offline or it has not been heard from since a reboot.
+|str | STATUS : Default is the status after first loading a driver and the value has never been set. `active` - Status if the value is active. `last_known `- The Last value received. The device either went offline or it has not been heard from since a reboot.
 | int | TIMESTAMP: Timestamp of when the last value was received. |
 | float | CELSIUS or FAHRENHEIT: Last known temperature. Only the value in the proxy's current scale is sent. |
 

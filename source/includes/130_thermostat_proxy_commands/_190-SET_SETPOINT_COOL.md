@@ -23,7 +23,7 @@ Sets the cool setpoint.
 
 ### Command Sent to Protocol Driver
 
-`SET_SETPOINT_COOL` - sends the clamped cool setpoint to the protocol driver. The same command, with the same parameters, is sent when the proxy calculates the value itself (see `INC_SETPOINT_COOL` and `DEC_SETPOINT_COOL` when `can_inc_dec_setpoints` is false).
+`SET_SETPOINT_COOL` - sends the clamped cool setpoint to the protocol driver. The same command, with the same parameters, is sent when the proxy calculates the value itself (see `INC_SETPOINT_COOL` and `DEC_SETPOINT_COOL` when `can_inc_dec_setpoints` is false).
 
 | Parameter    | Type   | Description |
 | ------------ | ------ | ----------- |
