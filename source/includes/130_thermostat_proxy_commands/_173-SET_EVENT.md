@@ -12,12 +12,14 @@ Sets a single thermostat event payload. This command is **NOT** handled by the p
 
 | Parameter | Type   | Description                            |
 | --------- | ------ | -------------------------------------- |
-| PRESET    | STRING | Name of the Preset that was triggered. |
+| PRESET    | STR    | Name of the Preset that was triggered. |
 
 
 ### Command Sent to Protocol Driver
 
 `SET_EVENT`
+
+The proxy sends it when the current preset schedule event changes, and again when the driver connects (when `can_preset_schedule` is true). `PRESET` is the preset name. If all events are removed, nothing is sent.
 
 
 ### Notification

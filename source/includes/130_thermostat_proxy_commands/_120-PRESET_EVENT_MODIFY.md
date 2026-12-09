@@ -10,14 +10,14 @@ Modifies an existing Preset Schedule Event. This command is only valid when the 
 
 | Parameter                | Type | Description                                                                                             |
 | ------------------------ | ---- | ------------------------------------------------------------------------------------------------------- |
-| PRESET                   | STR  | Event Name                                                                                              |
+| PRESET                   | STR  | Preset name                                                                                             |
 | PRESET_ID (new to 4.3.0) | INT  | Preset ID. Added in 4.3.0. Preferred over PRESET when both are present. Mutually exclusive with PRESET. |
-| WEEKDAY:                 | INT  | Day of the week. Valid range is 0-6, with Sunday = 0.                                                   |
+| WEEKDAY                  | INT  | Day of the week. Valid range is 0-6, with Sunday = 0.                                                   |
 | HOUR                     | INT  | 0-23                                                                                                    |
-| MINUTE                   | INT  | 0-60                                                                                                    |
-| NEW WEEKDAY              | INT  | New day of the week. Valid range is 0-6, with Sunday = 0                                                |
-| NEW HOUR                 | INT  | New hour of the day. Valid range is 0-23.                                                               |
-| NEW MINUTE               | INT  | New minute of the hour. Valid range is 0-59.                                                            |
+| MINUTE                   | INT  | 0-59                                                                                                    |
+| NEW_WEEKDAY              | INT  | New day of the week. Valid range is 0-6, with Sunday = 0                                                |
+| NEW_HOUR                 | INT  | New hour of the day. Valid range is 0-23.                                                               |
+| NEW_MINUTE               | INT  | New minute of the hour. Valid range is 0-59.                                                            |
 
 
 ### Returns

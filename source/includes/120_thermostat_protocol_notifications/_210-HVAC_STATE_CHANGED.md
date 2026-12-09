@@ -10,7 +10,7 @@ Notification that should be sent to the proxy when the HVAC state has changed. C
 
 | Parameter | Type | Description                                                   |
 | --------- | ---- | ------------------------------------------------------------- |
-| STATE:    | STR  | One of the supported HVAC states for example: Off, Heat, Cool |
+| STATE     | STR  | One of the supported HVAC states for example: Off, Heat, Cool |
 
 
 ### Returns

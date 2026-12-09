@@ -1,6 +1,6 @@
 ## HOLD_UNTIL_MODE
 
-An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notification received by the proxy via a `C4:SendToProxy` call. It is a string value used to update the hold-until mode list. The value is passed through the payload as text, and it updates the corresponding [`hold_until_mode`][2] capability. If the parameter is not provided, the default is `date,time`.
+An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notification received by the proxy via a `C4:SendToProxy` call. It is a string value used to update the hold-until mode list. The value is passed through the payload as text, and it updates the corresponding [`hold_until_mode`][2] capability. If the parameter is absent or empty, the proxy leaves the capability's current value unchanged. The Default column shows the capability's default, not a value applied when the parameter is omitted.
 
 ### Name
 

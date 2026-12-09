@@ -5,7 +5,7 @@ Used to inform the proxy if the buttons on the device should be locked or not.
 
 ### Name
 
-`ALLOWED_HVAC_MODES_CHNAGED ()`
+`BUTTONS_LOCK_CHANGED ()`
 
 
 | Parameter | Type | Description                                           |

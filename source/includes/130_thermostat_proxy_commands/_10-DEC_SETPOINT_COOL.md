@@ -6,7 +6,7 @@ If `can_inc_dec_setpoints` is true, the proxy sends a `DEC_SETPOINT_COOL` co
 
 If `can_inc_dec_setpoints` is false, the proxy calculates the new cool setpoint locally based on the configured resolution and then sends a `SET_SETPOINT_COOL` command to the protocol driver with the updated value.
 
-When the thermostat is in Fahrenheit mode, the decrement is based on `COOL_SETPOINT_RESOLUTION_F` (typically 1). When it is in Celsius mode, the decrement is based on `COOL_SETPOINT_RESOLUTION_C` (typically 1).
+When the thermostat is in Fahrenheit mode, the decrement is based on `setpoint_cool_resolution_f` (typically 1). When it is in Celsius mode, the decrement is based on `setpoint_cool_resolution_c` (typically 1).
 
 
 ### Name

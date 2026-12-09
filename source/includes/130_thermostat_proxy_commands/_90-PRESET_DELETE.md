@@ -20,7 +20,9 @@ If `PRESET_ID` is provided, the proxy clears `NAME` and deletes the matching
 
 ### Command Sent to Protocol Driver
 
-`SET_PRESETS` - sends the current preset XML payload to the protocol driver.
+`SET_PRESETS` - sends the current preset XML to the protocol driver in the `XML` parameter. See [SET_PRESETS](#thermostat-proxy-commands-set_presets) for the format.
+
+Deleting a preset also deletes all of that preset's schedule events, so `SET_EVENTS` is sent as well. When deleting by `NAME`, the name is compared case-insensitively.
 
 
 ### Returns

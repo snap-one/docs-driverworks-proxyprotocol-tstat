@@ -6,7 +6,7 @@ If `can_inc_dec_setpoints` is true, the proxy sends an `INC_SETPOINT_HEAT` c
 
 If `can_inc_dec_setpoints` is false, the proxy calculates the new heat setpoint locally based on the configured resolution and then sends a `SET_SETPOINT_HEAT` command to the protocol driver with the updated value.
 
-When the thermostat is in Fahrenheit mode, the setpoint is increased by the value in `HEAT_SETPOINT_RESOLUTION_F` (typically 1). When it is in Celsius mode, it is increased by the value in `HEAT_SETPOINT_RESOLUTION_C` (typically 1).
+When the thermostat is in Fahrenheit mode, the setpoint is increased by the value in `setpoint_heat_resolution_f` (typically 1). When it is in Celsius mode, it is increased by the value in `setpoint_heat_resolution_c` (typically 1).
 
 
 ### Name

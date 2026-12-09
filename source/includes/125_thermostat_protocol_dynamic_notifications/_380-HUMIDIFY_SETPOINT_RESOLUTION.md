@@ -1,6 +1,6 @@
 ## HUMIDIFY_SETPOINT_RESOLUTION
 
-An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notification received by the proxy via a `C4:SendToProxy` call. It is a string-based integer value used to update the humidify setpoint resolution. The value is passed through the payload as a string representation of the number and is applied to the corresponding [`setpoint_humidify_resolution`][2] capability. If the parameter is not provided, the default is `1`.
+An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notification received by the proxy via a `C4:SendToProxy` call. It is a string-based integer value used to update the humidify setpoint resolution. The value is passed through the payload as a string representation of the number and is applied to the corresponding [`setpoint_humidify_resolution`][2] capability. If the parameter is absent or empty, the proxy leaves the capability's current value unchanged. The Default column shows the capability's default, not a value applied when the parameter is omitted.
 
 ### Name
 
@@ -8,7 +8,7 @@ An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notifica
 
 | Parameter                    | Type | Default | Capability                          | Range | Description                   |
 | ---------------------------- | ---- | ------- | ----------------------------------- | ----- | ----------------------------- |
-| HUMIDIFY_SETPOINT_RESOLUTION | INT  | 1       | [`setpoint_humidify_resolution`][2] | 0-100 | Humidify setpoint resolution. |
+| HUMIDIFY_SETPOINT_RESOLUTION | INT  | 1       | [`setpoint_humidify_resolution`][2] | 1-100 | Humidify setpoint resolution. |
 
 ### Lua example
 ```lua

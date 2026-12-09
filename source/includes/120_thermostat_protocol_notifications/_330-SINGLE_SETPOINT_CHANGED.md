@@ -11,7 +11,7 @@ Used to inform the proxy that the single setpoint has changed. This notification
 
 | Parameter | Type | Description                                                                                |
 | --------- | ---- | ------------------------------------------------------------------------------------------ |
-| SETPOINT  | INT  | The new temperature setpoint value.                                                        |
+| SETPOINT  | NUM  | The new temperature setpoint value (decimal).                                              |
 | SCALE     | STR  | The scale being used for the setpoint. The values allowed are CELSIUS, C, FAHRENHEIT, or F |
 
  

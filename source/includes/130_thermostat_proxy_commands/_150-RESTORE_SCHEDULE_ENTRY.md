@@ -13,7 +13,6 @@ Restores a previously deleted schedule entry. This command was added in 4.3.0.
 | ------------- | ---- | -------------------------------------------------------------------------------------------------------------------------------- |
 | `ENTRY_INDEX` | INT  | Required. The schedule entry index to restore.                                                                                   |
 | `DAY_INDEX`   | INT  | Optional. If supplied, only the specified day is restored. If omitted, the restore applies across all days for that entry index. |
-|               |      |                                                                                                                                  |
 
 ### Notes
 

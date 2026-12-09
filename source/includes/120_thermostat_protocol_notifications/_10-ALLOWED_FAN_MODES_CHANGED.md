@@ -12,7 +12,7 @@ Updates the allowed fan mode list for the thermostat.
 
 | Name    | Type | Description                                              |
 | ------- | ---- | -------------------------------------------------------- |
-| `Modes` | LIST | Required. A comma-delimited list of available fan modes. |
+| `MODES` | LIST | Required. A comma-delimited list of available fan modes. |
 
 
 ### Updated variables

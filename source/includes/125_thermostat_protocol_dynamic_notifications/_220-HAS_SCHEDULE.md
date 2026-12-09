@@ -1,7 +1,7 @@
 
 ## HAS_SCHEDULE
 
-Introduced is OS Version 4.3.0. An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notification received by the proxy via a `C4:SendToProxy` call. It is a string-based Boolean value (`True`/`False`) used to enable or disable the [`has_schedule`][2] capability. When set to `True`, the device reports that a schedule is supported and the proxy should create or restore schedule state. When set to `False`, the schedule capability is disabled and the schedule is removed. If the parameter is not provided, the default is `False`.
+Introduced is OS Version 4.3.0. An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notification received by the proxy via a `C4:SendToProxy` call. It is a string-based Boolean value (`True`/`False`) used to enable or disable the [`scheduling`][2] capability. When set to `True`, the device reports that a schedule is supported and the proxy should create or restore schedule state. When set to `False`, the schedule capability is disabled and the schedule is removed. The proxy ignores this parameter when the driver has a static, non-empty [`schedule_default`][2] capability. If the parameter is absent or empty, the proxy leaves the capability's current value unchanged. The Default column shows the capability's default, not a value applied when the parameter is omitted.
 
 ### Name
 
@@ -9,7 +9,7 @@ Introduced is OS Version 4.3.0. An optional parameter included in a [`DYNAMIC_CA
 
 | Parameter    | Type | Default | Capability          | Description                                 |
 | ------------ | ---- | ------- | ------------------- | ------------------------------------------- |
-| HAS_SCHEDULE | BOOL | False   | [`has_schedule`][2] | True/False. Thermostat supports a schedule. |
+| HAS_SCHEDULE | BOOL | False   | [`scheduling`][2] | True/False. Thermostat supports a schedule. |
 
 ### Lua example
 ```lua

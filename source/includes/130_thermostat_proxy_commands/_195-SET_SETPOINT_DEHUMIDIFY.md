@@ -16,7 +16,7 @@ Sets the dehumidify setpoint. This command is available through programming and 
 
 ### Notification
 
-When the thermostat actually changes the dehumidify setpoint, the protocol driver should send back a [DEHUMIDIFY_SETPOINT_CHANGED]2 notification.
+When the thermostat actually changes the dehumidify setpoint, the protocol driver should send back a [DEHUMIDIFY_SETPOINT_CHANGED][2] notification.
 
 
 

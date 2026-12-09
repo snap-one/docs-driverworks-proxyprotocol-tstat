@@ -8,9 +8,9 @@ The actual humidity percent (integer 0-100) value detected by the thermostat has
 `HUMIDITY_CHANGED ()` 
 
 
-| Parameter | Description | Description       |
-| --------- | ----------- | ----------------- |
-| HUMIDITY  | INT         | HUMIDITY: (0-100) |
+| Parameter | Type | Description       |
+| --------- | ---- | ----------------- |
+| HUMIDITY  | INT  | HUMIDITY: (0-100) |
 
 
 

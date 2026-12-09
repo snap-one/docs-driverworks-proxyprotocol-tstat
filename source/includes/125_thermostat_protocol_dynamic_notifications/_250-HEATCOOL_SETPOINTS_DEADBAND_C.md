@@ -1,6 +1,6 @@
 ## HEATCOOL_SETPOINTS_DEADBAND_C
 
-An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notification received by the proxy via a `C4:SendToProxy` call. It is a string-based integer value used to update the heat/cool deadband in Celsius. The value is passed through the payload as a string representation of the number and is applied to the corresponding [`setpoint_heatcool_deadband_c`][2] capability. If the parameter is not provided, the default is `2`.
+An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notification received by the proxy via a `C4:SendToProxy` call. It is a string-based decimal value used to update the heat/cool deadband in Celsius. The value is passed through the payload as a string representation of the number and is applied to the corresponding [`setpoint_heatcool_deadband_c`][2] capability. If the parameter is absent or empty, the proxy leaves the capability's current value unchanged. The Default column shows the capability's default, not a value applied when the parameter is omitted.
 
 ### Name
 
@@ -8,7 +8,7 @@ An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notifica
 
 | Parameter                     | Type | Default | Capability                          | Range | Description                    |
 | ----------------------------- | ---- | ------- | ----------------------------------- | ----- | ------------------------------ |
-| HEATCOOL_SETPOINTS_DEADBAND_C | INT  | 2       | [`setpoint_heatcool_deadband_c`][2] |       | Heat/cool deadband in Celsius. |
+| HEATCOOL_SETPOINTS_DEADBAND_C | DOUBLE | 2       | [`setpoint_heatcool_deadband_c`][2] |       | Heat/cool deadband in Celsius. |
 
 ### Lua example
 ```lua

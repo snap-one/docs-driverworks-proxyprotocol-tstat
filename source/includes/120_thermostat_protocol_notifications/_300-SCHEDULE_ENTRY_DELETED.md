@@ -16,7 +16,7 @@ Notification that should be sent to the proxy when a schedule entry is deleted.
 
 ### Updated variables
 
-- `EntireSchedule` (ID = 1113)
+- `EntireSchedule` (ID = 1113), only when `DAY_INDEX` is omitted (all days)
 
 ### Lua example
 
@@ -37,4 +37,4 @@ C4:SendToProxy(bindingID, "SCHEDULE_ENTRY_DELETED", Params, "NOTIFY")
 
 None.
 
-This notification is new in 4.3.0. If a specific `DAY_INDEX` is provided, the handler deletes that one schedule entry for that day; otherwise, it applies the delete across all days. After the update, it refreshes the affected schedule data and sends the updated schedule to the UI.
+This notification is new in 4.3.0. If a specific `DAY_INDEX` is provided, the handler deletes that one schedule entry for that day; otherwise, it applies the delete across all days. After the update, it sends the affected entry (one day) or the whole schedule (all days) to the UI. Only the all-days path updates `EntireSchedule`.

@@ -1,6 +1,6 @@
 ## COOL_SETPOINT_MIN_F
 
-An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notification received by the proxy via a `C4:SendToProxy` call. It is a string-based integer value used to update the minimum cool setpoint in Fahrenheit. The value is passed through the payload as a string representation of the number and is applied to the corresponding [`setpoint_cool_min_f`][2] capability. If the parameter is not provided, the default is `39`.
+An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notification received by the proxy via a `C4:SendToProxy` call. It is a string-based decimal value used to update the minimum cool setpoint in Fahrenheit. The value is passed through the payload as a string representation of the number and is applied to the corresponding [`setpoint_cool_min_f`][2] capability. If the parameter is absent or empty, the proxy leaves the capability's current value unchanged. The Default column shows the capability's default, not a value applied when the parameter is omitted.
 
 ### Name
 
@@ -8,7 +8,9 @@ An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notifica
 
 | Parameter           | Type | Default | Capability                 | Range                                  | Description                          |
 | ------------------- | ---- | ------- | -------------------------- | -------------------------------------- | ------------------------------------ |
-| COOL_SETPOINT_MIN_F | INT  | 39      | [`setpoint_cool_min_f`][2] | 0-100 and < [`setpoint_cool_max_f`][2] | Minimum cool setpoint in Fahrenheit. |
+| COOL_SETPOINT_MIN_F | DOUBLE | 39      | [`setpoint_cool_min_f`][2] | Any number; see below | Minimum cool setpoint in Fahrenheit. |
+
+The proxy uses the lower of the Fahrenheit and Celsius minimums and the higher of the Fahrenheit and Celsius maximums as the range. If the resulting minimum is not below the maximum, the proxy ignores the update.
 
 ### Lua example
 ```lua

@@ -7,7 +7,7 @@ Adds a preset schedule event to run at the specified day and time. This command 
 `PRESET_EVENT_ADD ()`
 
 
-| Parameter                | Description | Description                                                                                             |
+| Parameter                | Type        | Description                                                                                             |
 | ------------------------ | ----------- | ------------------------------------------------------------------------------------------------------- |
 | PRESET                   | STR         | Preset name. Required before 4.3.0. In 4.3.0+, this is mutually exclusive with PRESET_ID.               |
 | PRESET_ID (new to 4.3.0) | INT         | Preset ID. Added in 4.3.0. Preferred over PRESET when both are present. Mutually exclusive with PRESET. |

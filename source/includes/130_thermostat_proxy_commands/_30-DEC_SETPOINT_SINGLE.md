@@ -4,9 +4,9 @@ Decreases the single setpoint. This command is handled by the proxy.
 
 If `can_inc_dec_setpoints` is true, the proxy sends a `DEC_SETPOINT_SINGLE` command to the protocol driver. 
 
-If `can_inc_dec_setpoints` is false, he proxy calculates the new setpoint locally based on the configured resolution and then sends a `SET_SETPOINT_SINGLE` command to the protocol driver with the updated setpoint value.
+If `can_inc_dec_setpoints` is false, the proxy calculates the new setpoint locally based on the configured resolution and then sends a `SET_SETPOINT_SINGLE` command to the protocol driver with the updated setpoint value.
 
-When the thermostat is in Fahrenheit mode, the decrement is based on `SINGLE_SETPOINT_RESOLUTION_F` (typically 1). When it is in Celsius mode, the decrement is based on `SINGLE_SETPOINT_RESOLUTION_C` (typically 1).
+When the thermostat is in Fahrenheit mode, the decrement is based on `setpoint_single_resolution_f` (typically 1). When it is in Celsius mode, the decrement is based on `setpoint_single_resolution_c` (typically 1).
 
 
 ### Name

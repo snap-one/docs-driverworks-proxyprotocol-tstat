@@ -10,7 +10,7 @@ New in 4.3.0.
 
 ### Updated variables
 
-- None directly.
+- `EntireSchedule` (ID = 1113), only when `DAY_INDEX` is omitted (all days). A single-day restore does not update it.
 - The handler updates the schedule entry state in memory and refreshes the UI schedule data:
     - `ConSendDataToUI(GetScheduleEntry(entry))` when a single day is targeted
     - `ConSendDataToUI(GetSchedule())` when the restore applies across the week

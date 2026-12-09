@@ -10,7 +10,7 @@ Updates the  Preset FIELDS TEMPLATE that UIs display for adding and modifying Pr
 
 | Parameter | Type | Description                                                |
 | --------- | ---- | ---------------------------------------------------------- |
-| XML       | XML  | XML text string of XML matching the Preset Schedule schema |
+| XML       | XML  | Required. XML text string whose root element is `<preset_fields>`. If the XML does not parse or the root is not `<preset_fields>`, the notification is ignored. |
 
 ### Sample preset_fields XML
 
