@@ -1,6 +1,6 @@
 ## CALIBRATION\_CHANGED
 
-Used to inform the proxy of the temperature calibration (offset) setting of the thermostat. Changes the variable `CALIBRATION` (ID = 1129).
+Used to inform the proxy of the temperature calibration (offset) setting of the thermostat. Changes the variable `CALIBRATION` (ID = 1129).
 
 
 ### Name

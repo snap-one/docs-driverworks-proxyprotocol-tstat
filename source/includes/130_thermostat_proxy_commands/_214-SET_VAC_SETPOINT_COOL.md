@@ -20,7 +20,7 @@ Sets the vacation cool setpoint. This command is **NOT** handled by the proxy an
 
 ### Notification
 
-When the thermostat actually changes the vacation setpoints, the protocol driver should send back a `VACATION_SETPOINTS` notification.
+When the thermostat actually changes the vacation setpoints, the protocol driver should send back a `VACATION_SETPOINTS` notification.
 
 
 ### Returns

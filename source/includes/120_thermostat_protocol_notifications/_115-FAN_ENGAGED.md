@@ -1,6 +1,6 @@
 ## FAN\_ENGAGED
 
-Used to inform the proxy if the fan is running. Changes a hidden analog variable only. It does not change `FAN_STATE`.
+Used to inform the proxy if the fan is running. Changes a hidden analog variable only. It does not change `FAN_STATE`.
 
 
 ### Name

@@ -1,6 +1,6 @@
 ## VACATION\_SETPOINTS
 
-Used to inform the proxy of the heat and cool setpoints used in vacation mode. Changes the variables `VACATION_HEAT_SETPOINT` (ID = 1110) and `VACATION_COOL_SETPOINT` (ID = 1111). Only a setpoint that has changed is updated and sent to the UI.
+Used to inform the proxy of the heat and cool setpoints used in vacation mode. Changes the variables `VACATION_HEAT_SETPOINT` (ID = 1110) and `VACATION_COOL_SETPOINT` (ID = 1111). Only a setpoint that has changed is updated and sent to the UI.
 
 The proxy ignores this notification if it has no vacation support.
 

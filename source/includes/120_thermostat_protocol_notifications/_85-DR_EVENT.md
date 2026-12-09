@@ -1,6 +1,6 @@
 ## DR\_EVENT
 
-Used to inform the proxy of the state of a demand response (DR) event. Changes the variables `IN_DR_EVENT` (ID = 1114), `CUR_DR_SETPOINT` (ID = 1115), `CUR_DR_ENDTIME` (ID = 1116) and `DR_EVENT_IS_MANDATORY` (ID = 1123). The event state is sent to the UI as `in_drlc_event`.
+Used to inform the proxy of the state of a demand response (DR) event. Changes the variables `IN_DR_EVENT` (ID = 1114), `CUR_DR_SETPOINT` (ID = 1115), `CUR_DR_ENDTIME` (ID = 1116) and `DR_EVENT_IS_MANDATORY` (ID = 1123). The event state is sent to the UI as `in_drlc_event`.
 
 
 ### Name

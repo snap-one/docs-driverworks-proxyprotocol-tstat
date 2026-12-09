@@ -1,6 +1,6 @@
 ## HEAT\_PUMP\_MODE
 
-Used to inform the proxy if the thermostat has a heat pump. Changes the variable `HEATPUMP` (ID = 1124). It does not change the `has_heat_pump` capability.
+Used to inform the proxy if the thermostat has a heat pump. Changes the variable `HEATPUMP` (ID = 1124). It does not change the `has_heat_pump` capability.
 
 
 ### Name

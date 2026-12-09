@@ -1,6 +1,6 @@
 ## VACATION\_MODE
 
-Used to inform the proxy if the thermostat is in vacation mode. Changes the variables `VACATION_MODE` (ID = 1109) and a hidden analog variable. Fires the event `VACATION_MODE_CHANGED` when the value changes. Sent to the UI as `vacation_mode`.
+Used to inform the proxy if the thermostat is in vacation mode. Changes the variables `VACATION_MODE` (ID = 1109) and a hidden analog variable. Fires the event `VACATION_MODE_CHANGED` when the value changes. Sent to the UI as `vacation_mode`.
 
 The proxy ignores this notification if it has no vacation support.
 

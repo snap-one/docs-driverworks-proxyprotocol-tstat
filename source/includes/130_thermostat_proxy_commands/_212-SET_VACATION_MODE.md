@@ -10,7 +10,7 @@ Turns vacation mode on or off. This command is **NOT** handled by the proxy and 
 
 | Parameter | Type   | Description                      |
 | --------- | ------ | -------------------------------- |
-| MODE      | STRING | `On` or `Off`.                   |
+| MODE      | STRING | `On` or `Off`.                   |
 
 
 ### Command Sent to Protocol Driver
@@ -20,7 +20,7 @@ Turns vacation mode on or off. This command is **NOT** handled by the proxy and 
 
 ### Notification
 
-When the thermostat actually changes vacation mode, the protocol driver should send back a `VACATION_MODE` notification.
+When the thermostat actually changes vacation mode, the protocol driver should send back a `VACATION_MODE` notification.
 
 
 ### Returns

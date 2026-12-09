@@ -1,6 +1,6 @@
 ## PRIMARY\_HEAT\_SOURCE
 
-Used to inform the proxy of the name of the primary heat source. Changes the variable `PRIMARY_HEAT_SOURCE` (ID = 1125).
+Used to inform the proxy of the name of the primary heat source. Changes the variable `PRIMARY_HEAT_SOURCE` (ID = 1125).
 
 
 ### Name
@@ -33,7 +33,7 @@ C4:SendToProxy(bindingID, "PRIMARY_HEAT_SOURCE", Params, "NOTIFY")
 
 ## AUXILIARY\_HEAT\_SOURCE
 
-Used to inform the proxy of the name of the auxiliary heat source. Changes the variable `AUXILIARY_HEAT_SOURCE` (ID = 1126).
+Used to inform the proxy of the name of the auxiliary heat source. Changes the variable `AUXILIARY_HEAT_SOURCE` (ID = 1126).
 
 
 ### Name
@@ -66,7 +66,7 @@ C4:SendToProxy(bindingID, "AUXILIARY_HEAT_SOURCE", Params, "NOTIFY")
 
 ## EMERGENCY\_HEAT\_SOURCE
 
-Used to inform the proxy of the name of the emergency heat source. Changes the variable `EMERGENCY_HEAT_SOURCE` (ID = 1127).
+Used to inform the proxy of the name of the emergency heat source. Changes the variable `EMERGENCY_HEAT_SOURCE` (ID = 1127).
 
 
 ### Name
@@ -99,7 +99,7 @@ C4:SendToProxy(bindingID, "EMERGENCY_HEAT_SOURCE", Params, "NOTIFY")
 
 ## REVERSING\_VALVE
 
-Used to inform the proxy of the state name of the reversing valve. Changes the variable `REVERSING_VALVE` (ID = 1128).
+Used to inform the proxy of the state name of the reversing valve. Changes the variable `REVERSING_VALVE` (ID = 1128).
 
 
 ### Name

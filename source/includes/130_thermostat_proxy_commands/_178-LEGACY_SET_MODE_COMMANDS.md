@@ -1,6 +1,6 @@
 ## SET_HVAC_MODE, SET_FAN_MODE and SET_HOLD_MODE
 
-These are legacy commands. They are **NOT** handled by the proxy and are not used by new drivers (see `SET_MODE_HVAC`, `SET_MODE_FAN` and `SET_MODE_HOLD`). The proxy sends them to the protocol driver only when the older (V1) thermostat variables for the HVAC mode, fan mode or hold mode are changed.
+These are legacy commands. They are **NOT** handled by the proxy and are not used by new drivers (see `SET_MODE_HVAC`, `SET_MODE_FAN` and `SET_MODE_HOLD`). The proxy sends them to the protocol driver only when the older (V1) thermostat variables for the HVAC mode, fan mode or hold mode are changed.
 
 ### Name
 
@@ -16,7 +16,7 @@ These are legacy commands. They are **NOT** handled by the proxy and are not use
 
 ### Command Sent to Protocol Driver
 
-`SET_HVAC_MODE`, `SET_FAN_MODE` or `SET_HOLD_MODE`
+`SET_HVAC_MODE`, `SET_FAN_MODE` or `SET_HOLD_MODE`
 
 
 ### Returns
