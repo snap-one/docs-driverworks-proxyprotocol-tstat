@@ -29,7 +29,7 @@ Boolean to enable/disable the `can_dehumidify` capability, if the device support
 
 
 ### can_fixed_schedule_and_presets
-Introduced in 4.3.0. Indicates support for both the legacy schedule plus presets. When `<can_fixed_schedule_and_presets>` is true then `<can_preset>` and `<can_preset_schedule>` should be set to false. This capability allows the driver to use the legacy scheduler along with supporting presets. This capability can be changed through the [`CAN_FIXED_SCHEDULE_AND_PRESETS` ][7] dynamic notification.
+Introduced in 4.3.0. Indicates support for both the legacy schedule plus presets. When `<can_fixed_schedule_and_presets>` is true then `<can_preset>` and `<can_preset_schedule>` should be set to false. This capability allows the driver to use the legacy scheduler along with supporting presets. It does not enable preset schedule events: those need `can_preset_schedule`, and Composer does not show them while `can_fixed_schedule_and_presets` is true. This capability can be changed through the [`CAN_FIXED_SCHEDULE_AND_PRESETS` ][7] dynamic notification.
 
 
 ### can_heat
@@ -169,7 +169,7 @@ XML of fields for settings that are potentially unique to the protocol driver, y
 
 
 ### schedule_default
-An XML block indicating the default schedule for the device.  Legacy scheduling is mutually exclusive to preset scheduling unless `can_fixed_schedule_and_presets` is true which was introduced in 4.3.0. Whether scheduling is static or dynamic is decided by `schedule_default` alone. If the driver has a non-empty `schedule_default` capability, scheduling is static and the dynamic [`HAS_SCHEDULE`][26] notification is ignored. If `schedule_default` is missing or empty, scheduling is dynamic: the driver turns it on with `HAS_SCHEDULE`. There is no dynamic notification parameter for `schedule_default`. See the example below.
+An XML block indicating the default schedule for the device.  Legacy scheduling is mutually exclusive to preset scheduling. Since 4.3.0, `can_fixed_schedule_and_presets` adds presets to the legacy schedule, but not preset schedule events. Whether scheduling is static or dynamic is decided by `schedule_default` alone. If the driver has a non-empty `schedule_default` capability, scheduling is static and the dynamic [`HAS_SCHEDULE`][26] notification is ignored. If `schedule_default` is missing or empty, scheduling is dynamic: the driver turns it on with `HAS_SCHEDULE`. There is no dynamic notification parameter for `schedule_default`. See the example below.
 
 
 ```xml
@@ -281,7 +281,7 @@ In the example used here, there are six schedule entries.
 ```
 
 ### scheduling
-A boolean indicating if the device supports a programmed schedule. If it is true and scheduling is static, it needs a `schedule_default` entry in the capabilities section in the driver.xml file. Mutually exclusive to Preset Scheduling unless `can_fixed_schedule_and_presets` is true. Whether scheduling is static or dynamic is decided by the `schedule_default` capability, not by `scheduling`. With a non-empty static `schedule_default`, `scheduling` comes from the static capabilities (true if it is absent) and the dynamic [`HAS_SCHEDULE`][26] notification is ignored. Without one, the driver turns scheduling on or off with `HAS_SCHEDULE`, which sets this capability.
+A boolean indicating if the device supports a programmed schedule. If it is true and scheduling is static, it needs a `schedule_default` entry in the capabilities section in the driver.xml file. Mutually exclusive to preset scheduling (`can_preset_schedule`). `can_fixed_schedule_and_presets` adds presets to the legacy schedule, but not preset schedule events. Whether scheduling is static or dynamic is decided by the `schedule_default` capability, not by `scheduling`. With a non-empty static `schedule_default`, `scheduling` comes from the static capabilities (true if it is absent) and the dynamic [`HAS_SCHEDULE`][26] notification is ignored. Without one, the driver turns scheduling on or off with `HAS_SCHEDULE`, which sets this capability.
 
 
 ### setpoint_cool_max

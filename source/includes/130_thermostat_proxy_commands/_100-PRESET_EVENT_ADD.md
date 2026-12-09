@@ -1,6 +1,6 @@
 ## PRESET\_EVENT\_ADD
 
-Adds a preset schedule event to run at the specified day and time. This command is only valid when the protocol driver supports either the can_preset_schedule capability or the can_fixed_schedule_and_presets capability (4.3.0+).
+Adds a preset schedule event to run at the specified day and time. This command is only valid when the protocol driver supports the `can_preset_schedule` capability. Preset schedule events are not available with `can_fixed_schedule_and_presets`: Composer does not show them while it is true.
 
 ### Name
 
