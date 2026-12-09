@@ -169,7 +169,7 @@ XML of fields for settings that are potentially unique to the protocol driver, y
 
 
 ### schedule_default
-An XML block indicating the default schedule for the device.  Legacy scheduling is mutually exclusive to preset scheduling unless `can_fixed_schedule_and_presets` is true which was introduced in 4.3.0. Whether scheduling is static or dynamic is decided by `schedule_default` alone. If the driver has a non-empty `schedule_default` capability, scheduling is static and the dynamic [`HAS_SCHEDULE`][26] notification is ignored. If `schedule_default` is missing or empty, scheduling is dynamic: the driver turns it on with `HAS_SCHEDULE`. There is no dynamic notification parameter for `schedule_default`. See the example below.
+An XML block indicating the default schedule for the device.  Legacy scheduling is mutually exclusive to preset scheduling unless `can_fixed_schedule_and_presets` is true which was introduced in 4.3.0. Whether scheduling is static or dynamic is decided by `schedule_default` alone. If the driver has a non-empty `schedule_default` capability, scheduling is static and the dynamic [`HAS_SCHEDULE`][26] notification is ignored. If `schedule_default` is missing or empty, scheduling is dynamic: the driver turns it on with `HAS_SCHEDULE` and provides the default entries when the proxy sends `QUERY_SCHEDULE_DEFAULTS`. There is no dynamic notification parameter for `schedule_default`. See the example below.
 
 
 ```xml
