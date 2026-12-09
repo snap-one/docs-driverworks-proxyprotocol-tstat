@@ -2,16 +2,16 @@
 
 
 ## GET\_SENSOR\_VALUE
-Used to require remote temperature sensor data via the control input connection binding. Note that command handling is not implemented in some drivers with a temperature control output connection. Sensor data cannot be be requested from these drivers.
+Used to require remote temperature sensor data via the control input connection binding. Note that command handling is not implemented in some drivers with a temperature control output connection. Sensor data cannot be requested from these drivers.
 
 ### Signature
 
 `GET_SENSOR_VALUE ()`
 
 
-| Parameter |
-
-`None`
+| Parameter | Type | Description                     |
+| --------- | ---- | ------------------------------- |
+| none      | None | This command has no parameters. |
 
 
 
