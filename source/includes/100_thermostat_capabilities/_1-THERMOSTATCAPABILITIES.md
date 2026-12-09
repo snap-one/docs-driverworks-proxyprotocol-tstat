@@ -120,10 +120,6 @@ Indicates if this thermostat has a remote sensor. Valid values: True/False.
 Boolean indicating if the device can provide a temperature of the thermostat/room. This capability can be changed through the [`HAS_TEMPERATURE` ][28] dynamic notification.
 
 
-### has_vacation_mode
-Vacation support has been deprecated. This capability should always be set to false.
-
-
 ### hold_modes
 This is a comma delimited list of the possible hold modes this thermostat supports. Valid values include: Off, 2 Hours, Until Next, Permanent with no spaces after the commas. This capability can be changed through the [`ALLOWED_HOLD_MODES_CHANGED` ][66] notification.
 

@@ -662,51 +662,6 @@ Updated by: [TEMPERATURE_CHANGED][5] notification
 
 
 
-### VACATION_COOL_SETPOINT
-Vacation cool setpoint, in the current scale. Changing the variable sends `SET_VAC_SETPOINT_COOL` to the driver.
-
-Variable ID: 1111
-
-Type: int
-
-Read Only: false
-
-Hidden: false
-
-Updated by: `VACATION_SETPOINTS` notification (VAC_COOL_SETPOINT)
-
-
-
-### VACATION_HEAT_SETPOINT
-Vacation heat setpoint, in the current scale. Changing the variable sends `SET_VAC_SETPOINT_HEAT` to the driver.
-
-Variable ID: 1110
-
-Type: int
-
-Read Only: false
-
-Hidden: false
-
-Updated by: `VACATION_SETPOINTS` notification (VAC_HEAT_SETPOINT)
-
-
-
-### VACATION_MODE
-Whether vacation mode is on. Changing the variable sends `SET_VACATION_MODE` to the driver. The proxy only updates it when the thermostat has vacation support.
-
-Variable ID: 1109
-
-Type: bool
-
-Read Only: false
-
-Hidden: false
-
-Updated by: `VACATION_MODE` notification (ON_VACATION)
-
-
-
 [1]: https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-notifications-cool_setpoint_changed
 [2]:  https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-notifications-fan_mode_changed
 [3]: https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-notifications-dehumidify_setpoint_changed
