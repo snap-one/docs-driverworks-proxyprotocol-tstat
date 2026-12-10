@@ -1,6 +1,6 @@
 ## SET_PRESET
 
-Sets the active thermostat preset. This command is available through programming and is only available when [can_preset][1] is enabled..
+Sets the active thermostat preset. This command is available through programming and is only available when [can_preset][1] is enabled.
 
 
 ### Name

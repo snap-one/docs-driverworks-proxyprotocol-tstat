@@ -17,7 +17,7 @@ Renames an existing preset by its `PRESET_ID`. This command was added in 4.3.0.
 
 - `PRESET_RENAME` is the 4.3.0 replacement for rename operations that previously relied on name-based matching.
 - The preset is resolved by `PRESET_ID`; a name is not used for lookup.
-- The new name must be valid and unique among existing presets.
+- The new name must be valid and unique among existing presets. Names are compared case-insensitively.
 - If the rename succeeds, the proxy updates the preset definition and updates any scheduled preset events that reference the renamed preset.
 
 ### Proxy behavior after completion

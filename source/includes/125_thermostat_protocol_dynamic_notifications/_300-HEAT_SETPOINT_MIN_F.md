@@ -1,6 +1,6 @@
 ## HEAT_SETPOINT_MIN_F
 
-An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notification received by the proxy via a `C4:SendToProxy` call. It is a string-based decimal value used to update the minimum heat setpoint in Fahrenheit. The value must be expressed as a string so it can be passed through the proxy notification payload format. If the parameter is not provided, the default is `0`.
+An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notification received by the proxy via a `C4:SendToProxy` call. It is a string-based decimal value used to update the minimum heat setpoint in Fahrenheit. The value must be expressed as a string so it can be passed through the proxy notification payload format. If the parameter is absent or empty, the proxy leaves the capability's current value unchanged. The Default column shows the capability's default, not a value applied when the parameter is omitted.
 
 ### Name
 
@@ -8,7 +8,9 @@ An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notifica
 
 | Parameter           | Type | Default | Capability                 | Range                                  | Description                          |
 | ------------------- | ---- | ------- | -------------------------- | -------------------------------------- | ------------------------------------ |
-| HEAT_SETPOINT_MIN_F | INT  | 31      | [`setpoint_heat_min_f`][2] | 0-100 and < [`setpoint_heat_max_f`][2] | Minimum heat setpoint in Fahrenheit. |
+| HEAT_SETPOINT_MIN_F | DOUBLE | 31      | [`setpoint_heat_min_f`][2] | Any number; see below | Minimum heat setpoint in Fahrenheit. |
+
+The proxy uses the lower of the Fahrenheit and Celsius minimums and the higher of the Fahrenheit and Celsius maximums as the range. If the resulting minimum is not below the maximum, the proxy ignores the update.
 
 ### Lua example
 ```lua

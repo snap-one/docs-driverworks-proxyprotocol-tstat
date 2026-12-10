@@ -1,6 +1,6 @@
 ## PRESET\_EVENT\_DELETE
 
-Deletes a Preset Schedule Preset. This command is only valid when the protocol driver supports either the can_preset_schedule capability or the can_fixed_schedule_and_presets capability (4.3.0+).
+Deletes a Preset Schedule Event. This command is only valid when the protocol driver supports the `can_preset_schedule` capability. Preset schedule events are not available with `can_fixed_schedule_and_presets`: Composer does not show them while it is true.
 
 
 ### Name

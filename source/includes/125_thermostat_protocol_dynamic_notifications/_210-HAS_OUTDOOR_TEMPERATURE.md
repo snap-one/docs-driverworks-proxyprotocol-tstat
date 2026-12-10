@@ -1,6 +1,6 @@
 ## HAS_OUTDOOR_TEMPERATURE
 
-An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notification received by the proxy via a `C4:SendToProxy` call. It is a string-based Boolean value (`True`/`False`) used to enable or disable the [`has_outdoor_temperature`][2] capability. When set to `True`, the thermostat supports and exposes outdoor temperature data; when set to `False`, the capability is disabled. If the parameter is not provided, the default is `False`.
+An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notification received by the proxy via a `C4:SendToProxy` call. It is a string-based Boolean value (`True`/`False`) used to enable or disable the [`has_outdoor_temperature`][2] capability. When set to `True`, the thermostat supports and exposes outdoor temperature data; when set to `False`, the capability is disabled. A change from `False` to `True` adds the outdoor temperature connection (binding 2); a change from `True` to `False` removes it. If the parameter is absent or empty, the proxy leaves the capability's current value unchanged. The Default column shows the capability's default, not a value applied when the parameter is omitted.
 
 ### Name
 

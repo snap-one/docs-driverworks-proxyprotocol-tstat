@@ -2,6 +2,36 @@
 Thermostats that use this proxy have the following registered variables that can be manipulated.
 Note: Temperature units are stored and processed in the proxy as current units, Celsius * 10.
 
+### AUXILIARY_HEAT_SOURCE
+Name of the auxiliary heat source.
+
+Variable ID: 1126
+
+Type: string
+
+Read Only: true
+
+Hidden: false
+
+Updated by: `AUXILIARY_HEAT_SOURCE` notification (NAME)
+
+
+
+### CALIBRATION
+Temperature calibration offset. Changing the variable sends the [`SET_CALIBRATION`][37] command to the driver.
+
+Variable ID: 1129
+
+Type: int
+
+Read Only: true
+
+Hidden: false
+
+Updated by: `CALIBRATION_CHANGED` notification (CALIBRATION)
+
+
+
 ### COOL_SETPOINT
 Current cool setpoint.
 
@@ -104,6 +134,21 @@ Read Only: true
 Hidden: true
 
 Updated by: [TEMPERATURE_CHANGED][5] and [FORCE_INFO][7] notifications
+
+
+
+### EMERGENCY_HEAT_SOURCE
+Name of the emergency heat source.
+
+Variable ID: 1127
+
+Type: string
+
+Read Only: true
+
+Hidden: false
+
+Updated by: `EMERGENCY_HEAT_SOURCE` notification (NAME)
 
 
 
@@ -224,6 +269,21 @@ Read Only: true
 Hidden: false
 
 Updated by: [DYNAMIC_CAPABILITIES_CHANGED][9] notification
+
+
+
+### HEATPUMP
+Whether the thermostat is a heat pump.
+
+Variable ID: 1124
+
+Type: bool
+
+Read Only: true
+
+Hidden: false
+
+Updated by: `HEAT_PUMP_MODE` notification (HAS_HEAT_PUMP) and the [`HAS_HEAT_PUMP`][38] dynamic capability
 
 
 
@@ -482,6 +542,36 @@ Updated by: [PRESET_CHANGED][29] notification
 
 
 
+### PRIMARY_HEAT_SOURCE
+Name of the primary heat source.
+
+Variable ID: 1125
+
+Type: string
+
+Read Only: true
+
+Hidden: false
+
+Updated by: `PRIMARY_HEAT_SOURCE` notification (NAME)
+
+
+
+### REVERSING_VALVE
+Name of the reversing valve state.
+
+Variable ID: 1128
+
+Type: string
+
+Read Only: true
+
+Hidden: false
+
+Updated by: `REVERSING_VALVE` notification (NAME)
+
+
+
 ### SCALE
 Current scale passed in on the `SCALE_CHANGED` notify.
 
@@ -600,4 +690,5 @@ Updated by: [TEMPERATURE_CHANGED][5] notification
 [34]: https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-notifications-schedule_entry_changed
 [35]: https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-notifications-single_setpoint_changed
 [36]: https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-dynamic-notifications-humidity_setpoints_deadband
-
+[37]: https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-proxy-commands-set_calibration
+[38]: https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-dynamic-notifications-has_heat_pump

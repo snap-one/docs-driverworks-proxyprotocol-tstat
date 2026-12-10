@@ -7,15 +7,11 @@ The dehumidify setpoint has changed.
 `DEHUMIDIFY_SETPOINT_CHANGED ()`
 
 
-| Parameter | Description                                                     |
-| --------- | --------------------------------------------------------------- |
-| int       | SETPOINT: (0-100). To UI comes through as `dehumidify_setpoint` |
+| Parameter | Type | Description                                                                |
+| --------- | ---- | -------------------------------------------------------------------------- |
+| SETPOINT  | INT  | Required. New setpoint (0-100). To UI comes through as `dehumidify_setpoint`. |
 
 
 ### Returns
 
-`None
-`
-
-
-
+`None`

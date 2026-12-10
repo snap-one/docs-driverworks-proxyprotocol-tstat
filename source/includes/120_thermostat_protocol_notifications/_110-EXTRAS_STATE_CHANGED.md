@@ -1,6 +1,6 @@
 ## EXTRAS\_STATE\_CHANGED
 
-Update the Extras Setup, displayed in the UI 
+Update the Extras State, displayed in the UI 
 
 ### Name
 

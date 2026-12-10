@@ -1,6 +1,6 @@
 ## HAS_HUMIDITY
 
-An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notification received by the proxy via a `C4:SendToProxy` call. It is a string-based Boolean value (`True`/`False`) used to enable or disable the [`has_humidity`][2] capability. When set to `True`, the thermostat exposes humidity values; when set to `False`, the capability is disabled. If the parameter is not provided, the default is `False`.
+An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notification received by the proxy via a `C4:SendToProxy` call. It is a string-based Boolean value (`True`/`False`) used to enable or disable the [`has_humidity`][2] capability. When set to `True`, the thermostat exposes humidity values; when set to `False`, the capability is disabled. A change from `False` to `True` adds the humidity connection (binding 3); a change from `True` to `False` removes it. If the parameter is absent or empty, the proxy leaves the capability's current value unchanged. The Default column shows the capability's default, not a value applied when the parameter is omitted.
 
 ### Name
 

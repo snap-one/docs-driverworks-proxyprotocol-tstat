@@ -1,6 +1,6 @@
 ## FORCE_INFO
 
-A no-payload trigger that tells the thermostat proxy to refresh the current UI state from its internal values. When a proxy receives a `FORCE_INFO` notification, it re-sends the current scale, temperature, HVAC mode, fan mode, hold mode, HVAC state, fan state, and heat/cool setpoints back to the UI so the display stays synchronized without requiring a separate variable-specific notification.
+A no-payload trigger that tells the thermostat proxy to refresh the current UI state from its internal values. When a proxy receives a `FORCE_INFO` notification, it re-sends its current values to the UI and sets the matching variables, so the display stays synchronized without requiring a separate variable-specific notification.
 
 ### Name
 
@@ -22,10 +22,10 @@ C4:SendToProxy(bindingID, "FORCE_INFO", Params, "NOTIFY")
 
 ### What this refreshes
 
-The proxy uses `FORCE_INFO` to push the most recent values for the following items back to the UI:
+The proxy uses `FORCE_INFO` to push the most recent values for the following items back to the UI and to set the matching variables:
 
 - scale
-- current temperature
+- current temperature (and the display temperature)
 - HVAC mode
 - fan mode
 - hold mode
@@ -33,6 +33,14 @@ The proxy uses `FORCE_INFO` to push the most recent values for the following ite
 - fan state
 - heat setpoint
 - cool setpoint
-- display temperature values
+- single setpoint
+- outdoor temperature
+- humidity and humidity resolution
+- humidity mode
+- humidity state
+- humidify setpoint
+- dehumidify setpoint
+
+For hold mode only the mode string is sent. The hold-until date and time are not re-sent.
 
 This is a refresh trigger, not a state-change command. It does not require any parameters and does not update the target device; it simply re-sends the current data from the proxy to the UI.

@@ -1,14 +1,14 @@
 ## HAS_HEAT_PUMP
 
-An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notification received by the proxy via a `C4:SendToProxy` call. It is a string-based Boolean value (`True`/`False`) used to enable or disable the [`has_heat_pump`][2] capability. When set to `True`, the thermostat is configured as a heat pump system; when set to `False`, the capability is disabled. If the parameter is not provided, the default is `False`.
+An optional parameter included in a [`DYNAMIC_CAPABILITIES_CHANGED`][1] notification received by the proxy via a `C4:SendToProxy` call. It is a string-based Boolean value (`True`/`False`) used to set the heat pump flag. It is not a capability. When set to `True` or `False`, the proxy updates the `HEATPUMP` variable accordingly. If the parameter is absent or empty, the proxy leaves the capability's current value unchanged. The Default column shows the initial value of the flag, not a value applied when the parameter is omitted.
 
 ### Name
 
 `HAS_HEAT_PUMP ()`
 
-| Parameter | Type | Default | Capability | Description |
-| --------- | ---- | ------- | ---------- | ----------- |
-| HAS_HEAT_PUMP | BOOL | False | [`has_heat_pump`][2] | True/False. Thermostat is configured as a heat pump. |
+| Parameter | Type | Default | Description |
+| --------- | ---- | ------- | ----------- |
+| HAS_HEAT_PUMP | BOOL | False | True/False. Thermostat is configured as a heat pump. Sets the `HEATPUMP` variable. |
 
 ### Lua example
 ```lua

@@ -17,6 +17,17 @@ Used in conjunction with Preset Scheduling. This command is sent to the protocol
 
 `SET_EVENTS`
 
+The proxy sends it whenever an event is added, modified or deleted, when a preset that has events is renamed or deleted, and again when the driver connects (when `can_preset_schedule` is true).
+
+#### Sample XML
+
+```xml
+<events>
+    <event preset_id="1" preset="Home" weekday="1" hour="6" minute="30"/>
+    <event preset_id="2" preset="Away" weekday="1" hour="8" minute="0"/>
+</events>
+```
+
 
 ### Notification
 

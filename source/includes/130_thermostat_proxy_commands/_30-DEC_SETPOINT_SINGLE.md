@@ -4,9 +4,9 @@ Decreases the single setpoint. This command is handled by the proxy.
 
 If `can_inc_dec_setpoints` is true, the proxy sends a `DEC_SETPOINT_SINGLE` command to the protocol driver. 
 
-If `can_inc_dec_setpoints` is false, he proxy calculates the new setpoint locally based on the configured resolution and then sends a `SET_SETPOINT_SINGLE` command to the protocol driver with the updated setpoint value.
+If `can_inc_dec_setpoints` is false, the proxy calculates the new setpoint locally based on the configured resolution and then sends a `SET_SETPOINT_SINGLE` command to the protocol driver with the updated setpoint value.
 
-When the thermostat is in Fahrenheit mode, the decrement is based on `SINGLE_SETPOINT_RESOLUTION_F` (typically 1). When it is in Celsius mode, the decrement is based on `SINGLE_SETPOINT_RESOLUTION_C` (typically 1).
+When the thermostat is in Fahrenheit mode, the decrement is based on [`setpoint_single_resolution_f`][1] (typically 1). When it is in Celsius mode, the decrement is based on [`setpoint_single_resolution_c`][2] (typically 1). These are dynamic capabilities: the protocol driver can change them at runtime with the [`SINGLE_SETPOINT_RESOLUTION_F`][3] and [`SINGLE_SETPOINT_RESOLUTION_C`][4] notifications.
 
 
 ### Name
@@ -40,6 +40,11 @@ See the thermostat setpoint notification documentation for the exact parameter d
 ### Returns
 
 `None`
+
+[1]: https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-capabilities-thermostat-capabilities-setpoint_single_resolution_f
+[2]: https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-capabilities-thermostat-capabilities-setpoint_single_resolution_c
+[3]: https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-dynamic-notifications-single_setpoint_resolution_f
+[4]: https://snap-one.github.io/docs-driverworks-proxyprotocol-tstat/#thermostat-dynamic-notifications-single_setpoint_resolution_c
 
 
 
